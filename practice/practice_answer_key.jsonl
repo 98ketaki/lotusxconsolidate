@@ -1,0 +1,6 @@
+{"case_id": "P-101", "gene_id_a": "9002", "gene_id_b": "9002", "decision": "SAME", "genes": ["F2RL3 human", "F2RL3 human"], "why": "The thrombin receptor.", "literature_based": false, "sources": []}
+{"case_id": "P-102", "gene_id_a": null, "gene_id_b": "5599", "decision": "UNRESOLVED", "genes": [null, "MAPK8 human"], "why": "Family-wide antibody.", "literature_based": false, "sources": []}
+{"case_id": "P-103", "gene_id_a": "5652", "gene_id_b": "10487", "decision": "DISTINCT", "genes": ["PRSS8 human", "CAP1 human"], "why": "Channel-activating protease 1 is PRSS8.", "literature_based": false, "sources": []}
+{"case_id": "P-104", "gene_id_a": "24387", "gene_id_b": "24387", "decision": "SAME", "genes": ["Gfap rat", "Gfap rat"], "why": "The corrected log applies.", "literature_based": false, "sources": []}
+{"case_id": "P-105", "gene_id_a": null, "gene_id_b": "29126", "decision": "UNRESOLVED", "genes": [null, "CD274 human"], "why": "Probably human is not established.", "literature_based": false, "sources": []}
+{"case_id": "P-106", "gene_id_a": "21926", "gene_id_b": "7124", "decision": "DISTINCT", "genes": ["Tnf mouse", "TNF human"], "why": "Mouse assay on mouse serum.", "literature_based": false, "sources": []}
